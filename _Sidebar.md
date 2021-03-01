@@ -1,0 +1,1 @@
+* [Pertemuan 6](https://github.com/eljitech/kelasanalystdb/wiki/Pekan-2-:-Pertemuan-6)
